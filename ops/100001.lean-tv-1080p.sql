@@ -52,7 +52,8 @@ DELETE FROM quality_profile_custom_formats WHERE quality_profile_name = 'Lean TV
 DELETE FROM quality_profile_custom_formats WHERE quality_profile_name = 'Lean TV 1080p' AND custom_format_name = 'No Audio';
 UPDATE quality_profile_custom_formats SET score = 1450 WHERE quality_profile_name = 'Lean TV 1080p' AND custom_format_name = 'HD Bluray Tier 01';
 UPDATE quality_profile_custom_formats SET score = 1400 WHERE quality_profile_name = 'Lean TV 1080p' AND custom_format_name = 'HD Bluray Tier 02';
-INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score) VALUES ('Lean TV 1080p', 'Lean 1080p WEB-DL HEVC', 'sonarr', 2400);
+INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score) VALUES ('Lean TV 1080p', 'Lean 1080p WEB-DL HEVC (HDR)', 'sonarr', 2400);
+INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score) VALUES ('Lean TV 1080p', 'Lean 1080p WEB-DL HEVC (SDR)', 'sonarr', 2400);
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score) VALUES ('Lean TV 1080p', 'Lean HONE WEB', 'sonarr', 2400);
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score) VALUES ('Lean TV 1080p', 'Lean 1080p Bluray HEVC Tier 1', 'sonarr', 2300);
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score) VALUES ('Lean TV 1080p', 'Lean HONE Bluray', 'sonarr', 2300);
