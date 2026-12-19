@@ -53,7 +53,8 @@ DELETE FROM quality_profile_custom_formats WHERE quality_profile_name = 'Lean Mo
 DELETE FROM quality_profile_custom_formats WHERE quality_profile_name = 'Lean Movies 1080p' AND custom_format_name = 'No Audio';
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score) VALUES ('Lean Movies 1080p', 'Lean LQ', 'radarr', -10000);
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score) VALUES ('Lean Movies 1080p', 'Lean Remux', 'radarr', -10000);
-INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score) VALUES ('Lean Movies 1080p', 'Lean 1080p WEB-DL HEVC', 'radarr', 2600);
+INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score) VALUES ('Lean Movies 1080p', 'Lean 1080p WEB-DL HEVC (HDR)', 'radarr', 2600);
+INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score) VALUES ('Lean Movies 1080p', 'Lean 1080p WEB-DL HEVC (SDR)', 'radarr', 2600);
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score) VALUES ('Lean Movies 1080p', 'Lean HONE WEB', 'radarr', 2600);
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score) VALUES ('Lean Movies 1080p', 'Lean 1080p Bluray HEVC Tier 1', 'radarr', 2500);
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score) VALUES ('Lean Movies 1080p', 'Lean HONE Bluray', 'radarr', 2500);
